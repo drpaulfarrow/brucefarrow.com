@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "tiS7dJvZjyA",
+      "title": "the devil is so tuff... #edit #cuphead",
+      "published": "2026-12-25T10:57:04+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/tiS7dJvZjyA/hqdefault.jpg",
+      "description": "",
+      "blurb": null
+    },
+    {
       "id": "OpTFYywHmhg",
       "title": "first cuphead edit (pls get me  to 50 subs) #edit#cuphead",
       "published": "2026-12-24T13:56:21+00:00",
@@ -111,14 +119,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/4mWMixnlCSM/hqdefault.jpg",
       "description": "",
       "blurb": "Grab your Zonai parts. A step-by-step Tears of the Kingdom build guide for a proper war machine."
-    },
-    {
-      "id": "uD0b7KH3BIE",
-      "title": "How to make a hovercraft #tutorial#totk",
-      "published": "2026-09-08T18:25:40+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/uD0b7KH3BIE/hqdefault.jpg",
-      "description": "",
-      "blurb": "Who needs a horse? Learn to build a hovercraft in Tears of the Kingdom and float over Hyrule in style."
     }
   ]
 }
